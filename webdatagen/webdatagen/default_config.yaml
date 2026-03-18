@@ -1,0 +1,51 @@
+seed_tasks_path: ""
+output_root: "runs"
+
+# vLLM OpenAI-compatible API (engine appends /v1/chat/completions — do not put /v1 on base_url)
+model:
+  base_url: "http://127.0.0.1:8001"
+  name: "Qwen/Qwen3.5-35B-A3B"
+  timeout_seconds: 120
+  api_key: "EMPTY"
+
+auth_policy: ""
+side_effect_policy: ""
+credentials_path: ""
+
+evaluation_generation_mode: "url_only"
+html_storage_mode: "full"
+
+max_depth: 12
+max_nodes_per_task: 200
+branch_n_max: 8
+shallow_budget_ratio_depth_0_2: 0.40
+max_llm_calls_per_task: 400
+max_llm_calls_per_task_postprocess: 50
+high_confidence_threshold: 0.75
+landing_signature_threshold: 0.7
+navigation_timeout_ms: 30000
+allow_insecure_certs: false
+browser_headless: true
+max_disk_per_task_mb: 200
+max_concurrent_llm_requests: 1
+trajectory_dynamic_k_max: 12
+
+branch_n_min: 1
+screenshot_format: "png"
+# Wikipedia-heavy pages can exceed Playwright's 30s default while waiting on fonts
+screenshot_timeout_ms: 120000
+llm_input_token_budget: 12000
+parallel_workers: 1
+
+allowlist_exceptions:
+  - "accounts.google.com"
+  - "www.google.com"
+  - "fonts.googleapis.com"
+  - "fonts.gstatic.com"
+  - "cdn.jsdelivr.net"
+  - "ajax.googleapis.com"
+
+enable_task_discovery: true
+max_task_discovery_calls_per_task: 30
+task_discovery_min_depth: 1
+task_discovery_min_confidence: 0.5

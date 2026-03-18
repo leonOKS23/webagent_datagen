@@ -1,0 +1,92 @@
+[
+  {
+    "index": "disc_0_0",
+    "task": "Find the price shown on the page",
+    "reference_task_length": 1,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "example.",
+          "url": "https://example.com/info"
+        }
+      },
+      {
+        "match_function_name": "url_exactly_match",
+        "content": {
+          "key": "",
+          "reference_answer": "https://example.com/info",
+          "url": "https://example.com/info"
+        }
+      },
+      {
+        "match_function_name": "url_semantic_match",
+        "content": {
+          "key": "",
+          "reference_answer": "Price: $99",
+          "url": "https://example.com/info"
+        }
+      }
+    ],
+    "source": {
+      "discovered_from_task_id": 0,
+      "source_state_id": "s_0_26be7f9458",
+      "source_url": "https://example.com/info",
+      "confidence": 0.9,
+      "category": "information_retrieval",
+      "state_path": [
+        "s_0_39032ca1d9",
+        "s_0_26be7f9458"
+      ],
+      "edge_path": [
+        "e_0_8f6ed25562"
+      ]
+    }
+  },
+  {
+    "index": "disc_0_1",
+    "task": "Navigate to the Example Domain info page",
+    "reference_task_length": 1,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "example.",
+          "url": "https://example.com/info"
+        }
+      },
+      {
+        "match_function_name": "url_exactly_match",
+        "content": {
+          "key": "",
+          "reference_answer": "https://example.com/info",
+          "url": "https://example.com/info"
+        }
+      },
+      {
+        "match_function_name": "url_semantic_match",
+        "content": {
+          "key": "",
+          "reference_answer": "example.com/info",
+          "url": "https://example.com/info"
+        }
+      }
+    ],
+    "source": {
+      "discovered_from_task_id": 0,
+      "source_state_id": "s_0_26be7f9458",
+      "source_url": "https://example.com/info",
+      "confidence": 0.8,
+      "category": "navigation",
+      "state_path": [
+        "s_0_39032ca1d9",
+        "s_0_26be7f9458"
+      ],
+      "edge_path": [
+        "e_0_8f6ed25562"
+      ]
+    }
+  }
+]

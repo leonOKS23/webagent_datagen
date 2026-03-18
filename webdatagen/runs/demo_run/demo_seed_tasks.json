@@ -1,0 +1,14 @@
+[
+  {
+    "index": 0,
+    "task": "Open example.com and find the example heading",
+    "reference_task_length": 2,
+    "evaluation": [
+      {
+        "content": {
+          "url": "https://example.com/"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+# Local testing config — pairs with scripts/serve_local.py
+# Start the model server first:
+#   python scripts/serve_local.py --model HuggingFaceTB/SmolVLM-256M-Instruct --port 8235
+# Then run:
+#   python -m webdatagen generate --config configs/local_test.yaml
+
+seed_tasks_path: "configs/test_seed_tasks.json"
+output_root: "runs"
+
+model:
+  base_url: "http://127.0.0.1:8236"
+  name: "HuggingFaceTB/SmolVLM-256M-Instruct"
+  timeout_seconds: 180
+  api_key: ""  # not needed for local server
+
+auth_policy: "skip"
+side_effect_policy: "block_mutations"
+
+# Small budgets for fast iteration
+max_depth: 5
+max_nodes_per_task: 15
+branch_n_max: 3
+branch_n_min: 1
+max_llm_calls_per_task: 30
+max_llm_calls_per_task_postprocess: 5
+max_disk_per_task_mb: 50
+
+browser_headless: true
+navigation_timeout_ms: 15000
+screenshot_format: "png"
+html_storage_mode: "truncated"

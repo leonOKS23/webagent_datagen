@@ -1,0 +1,16 @@
+You are identifying meaningful progress milestones in a web navigation task.
+You can see a screenshot of the current browser page.
+
+Task: {{ task_text }}
+Current URL: {{ current_url }}
+State summary: {{ state_summary_json }}
+
+A milestone is a state that represents meaningful intermediate progress toward the task goal.
+Examples: landing on the correct section of a website, completing a search, reaching a form page.
+Non-examples: trivial page loads, near-duplicate pages, cookie/popup dismissals.
+
+Respond ONLY with a JSON object (no markdown, no explanation outside JSON):
+{
+  "is_milestone": true,
+  "rationale": "This state shows meaningful progress because ..."
+}

@@ -1,0 +1,1 @@
+{"sample_id": "sample_traj_0_0_0", "task_id": 0, "trajectory_id": "traj_0_0", "prefix_state_ids": ["s_0_d7c28ce110"], "prefix_edge_ids": [], "next_action_label": "e_0_523990df00", "next_action_reasoning": {}}

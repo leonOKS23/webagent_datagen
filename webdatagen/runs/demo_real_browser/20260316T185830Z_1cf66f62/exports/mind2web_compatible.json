@@ -1,0 +1,33 @@
+[
+  {
+    "index": 0,
+    "task": "Open example.com and scroll the page",
+    "reference_task_length": 2,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "www.",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      },
+      {
+        "match_function_name": "url_exactly_match",
+        "content": {
+          "key": "",
+          "reference_answer": "https://www.iana.org/help/example-domains",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      },
+      {
+        "match_function_name": "url_semantic_match",
+        "content": {
+          "key": "",
+          "reference_answer": "Open example.com and scroll the ",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      }
+    ]
+  }
+]

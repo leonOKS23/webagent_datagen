@@ -1,0 +1,15 @@
+You are ranking web navigation trajectories by quality and diversity.
+This is a text-only analysis — no screenshot is provided.
+
+Task: {{ task_text }}
+Trajectories summary JSON: {{ trajectories_summary_json }}
+
+Rank these trajectories from best to worst. Prefer:
+1. Trajectories that end in "success" with high confidence.
+2. Shorter trajectories (fewer steps) over longer ones for the same outcome.
+3. Diverse trajectories that take different paths.
+
+Respond ONLY with a JSON object (no markdown, no explanation outside JSON):
+{
+  "ranked_trajectory_ids": ["traj_id_best", "traj_id_second", ...]
+}

@@ -1,0 +1,27 @@
+seed_tasks_path: "webdatagen/configs/test_seed_tasks_tiny.json"
+output_root: "webdatagen/runs"
+
+model:
+  base_url: "http://127.0.0.1:8234"
+  name: "HuggingFaceTB/SmolVLM-256M-Instruct"
+  timeout_seconds: 180
+  api_key: ""
+
+auth_policy: "skip"
+side_effect_policy: "block_mutations"
+
+evaluation_generation_mode: "url_only"
+html_storage_mode: "truncated"
+
+max_depth: 2
+max_nodes_per_task: 3
+branch_n_max: 1
+branch_n_min: 1
+shallow_budget_ratio_depth_0_2: 1.0
+max_llm_calls_per_task: 5
+max_llm_calls_per_task_postprocess: 2
+max_disk_per_task_mb: 30
+
+browser_headless: true
+navigation_timeout_ms: 15000
+screenshot_format: "png"

@@ -1,0 +1,31 @@
+# Run on d4 with vLLM on 127.0.0.1:8001 + Qwen3.5-35B (default_config.yaml).
+#   cd webdatagen && python -m webdatagen generate --config configs/cluster_d4.yaml
+#
+seed_tasks_path: "configs/cluster_one_seed.json"
+
+model:
+  timeout_seconds: 300
+output_root: "runs"
+
+auth_policy: "skip"
+side_effect_policy: "block_mutations"
+
+max_depth: 6
+max_nodes_per_task: 20
+branch_n_max: 2
+branch_n_min: 1
+max_llm_calls_per_task: 80
+max_llm_calls_per_task_postprocess: 15
+max_disk_per_task_mb: 150
+
+# Task discovery: LLM proposes new tasks from visited states (after graph is built)
+enable_task_discovery: true
+max_task_discovery_calls_per_task: 12
+task_discovery_min_depth: 1
+task_discovery_min_confidence: 0.45
+
+browser_headless: true
+navigation_timeout_ms: 25000
+screenshot_format: "png"
+html_storage_mode: "truncated"
+evaluation_generation_mode: "url_only"

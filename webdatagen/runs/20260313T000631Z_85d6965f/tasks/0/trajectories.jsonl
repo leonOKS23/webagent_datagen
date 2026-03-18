@@ -1,0 +1,1 @@
+{"trajectory_id": "traj_0_0", "task_id": 0, "state_path": ["s_0_8f346c7d66"], "edge_path": [], "milestones": [], "terminal_state_id": "s_0_8f346c7d66", "terminal_label": "success", "terminal_confidence": 0.6, "trajectory_score": 0.6}

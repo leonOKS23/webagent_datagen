@@ -1,0 +1,92 @@
+[
+  {
+    "index": "disc_0_0",
+    "task": "Navigate to the page: Example Domains",
+    "reference_task_length": 1,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "www.",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      },
+      {
+        "match_function_name": "url_exactly_match",
+        "content": {
+          "key": "",
+          "reference_answer": "https://www.iana.org/help/example-domains",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      },
+      {
+        "match_function_name": "url_semantic_match",
+        "content": {
+          "key": "",
+          "reference_answer": "https://www.iana.org/help/example-domains",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      }
+    ],
+    "source": {
+      "discovered_from_task_id": 0,
+      "source_state_id": "s_0_780ab5135c",
+      "source_url": "https://www.iana.org/help/example-domains",
+      "confidence": 0.85,
+      "category": "navigation",
+      "state_path": [
+        "s_0_d7c28ce110",
+        "s_0_780ab5135c"
+      ],
+      "edge_path": [
+        "e_0_523990df00"
+      ]
+    }
+  },
+  {
+    "index": "disc_0_1",
+    "task": "Open https://www.iana.org/help/example-domains and verify it loads",
+    "reference_task_length": 1,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "www.",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      },
+      {
+        "match_function_name": "url_exactly_match",
+        "content": {
+          "key": "",
+          "reference_answer": "https://www.iana.org/help/example-domains",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      },
+      {
+        "match_function_name": "url_semantic_match",
+        "content": {
+          "key": "",
+          "reference_answer": "Example Domains",
+          "url": "https://www.iana.org/help/example-domains"
+        }
+      }
+    ],
+    "source": {
+      "discovered_from_task_id": 0,
+      "source_state_id": "s_0_780ab5135c",
+      "source_url": "https://www.iana.org/help/example-domains",
+      "confidence": 0.8,
+      "category": "verification",
+      "state_path": [
+        "s_0_d7c28ce110",
+        "s_0_780ab5135c"
+      ],
+      "edge_path": [
+        "e_0_523990df00"
+      ]
+    }
+  }
+]

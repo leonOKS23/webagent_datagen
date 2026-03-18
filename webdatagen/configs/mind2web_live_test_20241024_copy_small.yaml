@@ -1,0 +1,40 @@
+# Small Mind2Web-Live seed run using only the first 5 tasks.
+# Run from the repository root:
+#   python -m webdatagen validate --config webdatagen/configs/mind2web_live_test_20241024_copy_small.yaml
+#   python -m webdatagen generate --config webdatagen/configs/mind2web_live_test_20241024_copy_small.yaml
+
+seed_tasks_path: "mind2web-live_test_20241024 copy.json"
+seed_task_limit: 5
+output_root: "webdatagen/runs/mind2web_live_test_20241024_copy_small"
+
+model:
+  base_url: "http://127.0.0.1:8001"
+  name: "Qwen/Qwen3.5-35B-A3B"
+  timeout_seconds: 180
+  api_key: "EMPTY"
+
+auth_policy: "skip"
+side_effect_policy: "block_mutations"
+
+evaluation_generation_mode: "url_only"
+html_storage_mode: "truncated"
+
+max_depth: 8
+max_nodes_per_task: 80
+branch_n_max: 4
+branch_n_min: 1
+max_llm_calls_per_task: 120
+max_llm_calls_per_task_postprocess: 20
+max_disk_per_task_mb: 120
+
+browser_headless: true
+navigation_timeout_ms: 30000
+screenshot_format: "png"
+screenshot_timeout_ms: 120000
+parallel_workers: 1
+max_concurrent_llm_requests: 1
+
+enable_task_discovery: true
+max_task_discovery_calls_per_task: 10
+task_discovery_min_depth: 2
+task_discovery_min_confidence: 0.9

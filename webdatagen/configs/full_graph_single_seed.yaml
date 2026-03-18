@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------------------
+# WHERE DO SEEDS COME FROM?
+#   The file named by seed_tasks_path (below). It is a JSON array of tasks.
+#   Each task needs: index, task (natural language), reference_task_length,
+#   and evaluation[] — the first entry with a "url" in content is the
+#   starting URL for the browser.
+# ---------------------------------------------------------------------------
+# Full graph from ONE seed: budgets match webdatagen defaults (wide + deep).
+# Expect many LLM calls and a long run. vLLM must stay up on :8001.
+#
+#   python -m webdatagen generate --config configs/full_graph_single_seed.yaml
+# ---------------------------------------------------------------------------
+
+seed_tasks_path: "configs/full_graph_single_seed.json"
+output_root: "runs"
+
+model:
+  # Per-request HTTP timeout to vLLM (Qwen3.5 + vision can exceed 5–15 min)
+  timeout_seconds: 2400
+
+auth_policy: "skip"
+side_effect_policy: "block_mutations"
+
+max_depth: 12
+max_nodes_per_task: 200
+branch_n_max: 8
+branch_n_min: 1
+shallow_budget_ratio_depth_0_2: 0.40
+max_llm_calls_per_task: 400
+max_llm_calls_per_task_postprocess: 50
+high_confidence_threshold: 0.75
+landing_signature_threshold: 0.7
+
+max_disk_per_task_mb: 300
+browser_headless: true
+navigation_timeout_ms: 30000
+screenshot_format: "png"
+screenshot_timeout_ms: 180000
+html_storage_mode: "truncated"
+evaluation_generation_mode: "url_only"
+trajectory_dynamic_k_max: 12
+
+enable_task_discovery: true
+max_task_discovery_calls_per_task: 30
+task_discovery_min_depth: 1
+task_discovery_min_confidence: 0.5

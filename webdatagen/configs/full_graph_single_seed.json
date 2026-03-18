@@ -1,0 +1,17 @@
+[
+  {
+    "index": 0,
+    "task": "Start on the English Wikipedia Main Page. Repeatedly follow links to open new Wikipedia pages (articles or special pages). Explore broadly: aim to reach many different URLs and depths. Only stop when the task seems complete or navigation is blocked.",
+    "reference_task_length": 12,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Main_Page"
+        }
+      }
+    ]
+  }
+]

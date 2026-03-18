@@ -1,0 +1,27 @@
+You are a web trajectory terminal judge with vision capabilities.
+You can see a screenshot of the current browser page.
+
+Task: {{ task_text }}
+State URL: {{ current_url }}
+State summary: {{ state_summary_json }}
+
+Look at the screenshot and determine whether the user's task has been completed.
+
+Respond ONLY with a JSON object (no markdown, no explanation outside JSON):
+{
+  "judge_label": "success|partial|failure|blocked|error",
+  "confidence": 0.9,
+  "reasoning": {
+    "goal_progress": "what parts of the task are done vs remaining",
+    "evidence": "specific visual/URL evidence from the screenshot",
+    "expected_result": "what a fully completed task would look like",
+    "risk_flags": "any concerns about false positives"
+  }
+}
+
+Label guide:
+- "success": The task goal is fully achieved — the correct page/content is visible.
+- "partial": Some progress but the task is not fully completed.
+- "failure": The navigation went to an unrelated page or dead end.
+- "blocked": Cannot proceed (login wall, CAPTCHA, paywall, etc.).
+- "error": Page crashed, timed out, or shows an error message.

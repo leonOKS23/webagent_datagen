@@ -1,0 +1,48 @@
+[
+  {
+    "index": 0,
+    "task": "Search for 'Python programming language' on Wikipedia and navigate to the article",
+    "reference_task_length": 3,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "wikipedia.",
+          "url": "https://en.wikipedia.org/"
+        }
+      },
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "Python",
+          "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+        }
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "task": "Find the Hacker News 'Show HN' page",
+    "reference_task_length": 2,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "news.ycombinator.com",
+          "url": "https://news.ycombinator.com/"
+        }
+      },
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "show",
+          "url": "https://news.ycombinator.com/show"
+        }
+      }
+    ]
+  }
+]

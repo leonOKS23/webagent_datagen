@@ -1,0 +1,17 @@
+[
+  {
+    "index": 0,
+    "task": "Open the English Wikipedia main page, then open any linked article from the main page.",
+    "reference_task_length": 2,
+    "evaluation": [
+      {
+        "match_function_name": "url_included_match",
+        "content": {
+          "key": "",
+          "reference_answer": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Main_Page"
+        }
+      }
+    ]
+  }
+]

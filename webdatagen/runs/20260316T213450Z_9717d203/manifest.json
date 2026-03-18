@@ -1,0 +1,22 @@
+{
+  "actual_llm_calls_expansion": 0,
+  "actual_llm_calls_postprocess": 0,
+  "config_hash": "f7ed213d6a0efcd0dcd90a41cd8d12c1c5b666330976fd987fc4d5bd4efe75cb",
+  "ended_at": "2026-03-16T21:35:16.922100+00:00",
+  "estimated_llm_calls": 20,
+  "prompt_hashes": {
+    "judge_v1.jinja2": "6a610a12826461ba0f27f88b3733774c94607f89707aade2d9debf056c43c541",
+    "milestone_v1.jinja2": "5ad73f9bbe3bf8bb40d66cdda340d0c6d29525e2d2605a5b041efd1b552353a6",
+    "policy_v1.jinja2": "5d2c8d28a04304a40f1e850eb1cd86835000040ea6d3842ddbc580c665b18150",
+    "task_discovery_v1.jinja2": "8983b016a3cbb754186c70f9646a2ffb4f7c730b0fe5c4460530ed4edf275c05",
+    "trajectory_rank_v1.jinja2": "0eb0022f22bd6e65fc66abc898d2c8b9118be75c6a62888c9d1ae22c4bd0c8ad"
+  },
+  "replay_fallback_count": 0,
+  "replay_fallback_rate": 0.0,
+  "run_id": "20260316T213450Z_9717d203",
+  "skipped_task_count": 1,
+  "started_at": "2026-03-16T21:34:50.492077+00:00",
+  "total_edges": 0,
+  "total_input_tokens": 0,
+  "total_output_tokens": 0
+}

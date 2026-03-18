@@ -1,0 +1,2 @@
+{"sample_id": "sample_traj_0_0_0", "task_id": 0, "trajectory_id": "traj_0_0", "prefix_state_ids": ["s_0_9117a66f77"], "prefix_edge_ids": [], "next_action_label": "e_0_12da9c8a95", "next_action_reasoning": {}}
+{"sample_id": "sample_traj_0_0_1", "task_id": 0, "trajectory_id": "traj_0_0", "prefix_state_ids": ["s_0_9117a66f77", "s_0_63f8dda07e"], "prefix_edge_ids": ["e_0_12da9c8a95"], "next_action_label": "e_0_59fb117526", "next_action_reasoning": {}}

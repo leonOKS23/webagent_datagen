@@ -1,0 +1,5 @@
+{"task_id": 0, "role": "policy", "http_status": "network_error", "retry": 1, "wait_seconds": 1.0, "timestamp": "2026-03-12T23:37:11.396505+00:00"}
+{"task_id": 0, "role": "policy", "http_status": "network_error", "retry": 2, "wait_seconds": 2.0, "timestamp": "2026-03-12T23:37:12.461626+00:00"}
+{"task_id": 0, "role": "policy", "http_status": "network_error", "retry": 3, "wait_seconds": 4.0, "timestamp": "2026-03-12T23:37:14.707631+00:00"}
+{"task_id": 0, "role": "policy", "http_status": "network_error", "retry": 4, "wait_seconds": 8.0, "timestamp": "2026-03-12T23:37:18.758322+00:00"}
+{"task_id": 0, "role": "policy", "http_status": "network_error", "retry": 5, "wait_seconds": 16.0, "timestamp": "2026-03-12T23:37:26.904001+00:00"}
